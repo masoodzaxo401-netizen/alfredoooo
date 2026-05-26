@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { background: #09090b; color: white; font-family: 'Segoe UI', sans-serif; text-align: center; padding: 20px; }
+        
+        .profile-img { 
+            width: 150px; height: 150px; border-radius: 50%; 
+            border: 4px solid #00d4ff; margin-bottom: 20px; object-fit: cover;
+            animation: pulse 2s infinite; transition: 0.5s;
+        }
+        .profile-img:hover { transform: rotate(360deg); border-color: #ff0055; }
+        @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(0, 212, 255, 0.7); } 70% { box-shadow: 0 0 0 20px rgba(0, 212, 255, 0); } 100% { box-shadow: 0 0 0 0 rgba(0, 212, 255, 0); } }
+
+        .container { max-width: 450px; margin: 40px auto; }
+        h1 { color: #00d4ff; text-shadow: 0 0 10px #00d4ff; }
+        .bio-text { color: #ccc; font-size: 1.1em; margin-bottom: 25px; font-style: italic; }
+        
+        .link { 
+            display: flex; align-items: center; justify-content: center; gap: 15px;
+            padding: 15px; margin: 12px 0; background: #18181b; border-radius: 50px;
+            text-decoration: none; color: white; transition: 0.4s; font-weight: bold;
+            border: 2px solid #333;
+        }
+
+        /* توهج الألوان الخاص لكل زر */
+        .yt:hover { border-color: #ff0000; box-shadow: 0 0 20px #ff0000; color: #ff0000; }
+        .ds:hover { border-color: #5865F2; box-shadow: 0 0 20px #5865F2; color: #5865F2; }
+        .ig:hover { border-color: #E1306C; box-shadow: 0 0 20px #E1306C; color: #E1306C; }
+        .fb:hover { border-color: #4267B2; box-shadow: 0 0 20px #4267B2; color: #4267B2; }
+        .tt:hover { border-color: #00f2ea; box-shadow: 0 0 20px #00f2ea; color: #00f2ea; }
+        
+        i { font-size: 22px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="https://yt3.googleusercontent.com/Sq-yfOnUgezISkib2FUPbE3RiSxmB8JGEN1ip890sVbIhTCR0nGrbKwocsPnQwM0KvR6pKFrUoY=s160-c-k-c0x00ffffff-no-rj" alt="ألفريدوووو" class="profile-img">
+        
+        <h1>ألفريدوووو</h1>
+        <p class="bio-text">
+            انت لست من محبي ماينكرافت ما لم تكن تتابعني<br>
+            تابعني ليصلك جنون ماينكرافت
+        </p>
+
+        <a href="https://www.youtube.com/@%D8%A3%D9%84%D9%81%D8%B1%D9%8A%D8%AF%D9%88%D9%88%D9%88%D9%88" class="link yt">
+            <i class="fab fa-youtube"></i> ألفريدوووو
+        </a>
+        <a href="https://discord.gg/TFCxWs5DN" class="link ds">
+            <i class="fab fa-discord"></i> ألفريدوووو
+        </a>
+        <a href="https://www.instagram.com/mmoh_amed01/" class="link ig">
+            <i class="fab fa-instagram"></i> mmoh_amed01
+        </a>
+        <a href="https://web.facebook.com/media/set/?vanity=61589758356454&set=a.122097059385325278" class="link fb">
+            <i class="fab fa-facebook"></i> ألفريدوووو
+        </a>
+        <a href="https://tiktok.com/@user34480404131691" class="link tt">
+            <i class="fab fa-tiktok"></i> user34480404131691
+        </a>
+    </div>
+</body>
+</html>
